@@ -1,0 +1,129 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+* {
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+  list-style: none;
+}
+
+body {
+  background-image: url("hero\ bacground\ image.jpg"); /* ✅ naam me space hata do */
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.hero {
+  height: 100vh;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login,.signup{
+  width: 350px;
+  padding: 30px;
+  background: linear-gradient(135deg, #000428, #004e92);
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.6);
+  text-align: center;
+}
+
+.login h1,.signup h1 {
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+/* ✅ input box with icons */
+.input-box {
+  position: relative;
+  margin: 15px 0;
+}
+
+.input-box input {
+  width: 100%;
+  padding: 12px 40px 12px 12px;
+  border: none;
+  border-radius: 6px;
+  outline: none;
+  background: #222;
+  color: #fff;
+}
+
+.input-box i {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #888;
+  font-size: 18px;
+  transition: 0.3s ease;
+}
+
+/* Focus glow */
+.input-box input:focus {
+  box-shadow: 0 0 8px #00f0ff, 0 0 15px #00f0ff inset;
+}
+.input-box input:focus + i {
+  color: #00f0ff;
+  text-shadow: 0 0 8px #00f0ff, 0 0 16px #00f0ff;
+}
+
+.login a ,.signup a{
+  display: block;
+  color: #bbb;
+  font-size: 14px;
+  margin: 10px 0;
+}
+
+.login button,.signup button {
+  width: 100%;
+  padding: 12px;
+  background: #007bff;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.3s;
+}
+
+.login button:hover,
+.signup button:hover {
+  background: #0056b3;
+}
+
+/* ✅ social icons */
+.social-icons {
+  margin-top: 20px;
+}
+.social-icons i {
+  font-size: 22px;
+  margin: 0 10px;
+  color: #bbb;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+.social-icons i:hover {
+  color: #00f0ff;
+  text-shadow: 0 0 10px #00f0ff, 0 0 20px #00f0ff;
+}
+@media (max-width: 480px) {
+  .login {
+    width: 90%;
+    padding: 20px;
+  }
+}
+.login button:hover {
+  background: #0056b3;
+  box-shadow: 0 0 10px #00f0ff;
+}
+a:hover{
+   color: #00f0ff;
+  text-shadow: 0 0 10px #00f0ff, 0 0 20px #00f0ff;
+}
